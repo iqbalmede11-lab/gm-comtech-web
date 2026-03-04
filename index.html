@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GM Comtech · Humans in Space concept</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="universe-bg">
+    <!-- navigation with NASA vibe + GM Comtech -->
+    <nav class="nav-bar">
+        <div class="logo-area" onclick="showHome()">
+            <span class="gm-logo">GM Comtech</span>
+            <span class="slash">/</span>
+            <span class="explore-tag">Explore</span>
+        </div>
+        <ul class="nav-links">
+            <li><a class="highlight" onclick="showHome()">Home</a></li>
+            <li><a onclick="showMultimedia()">Multimedia</a></li>
+            <li><a onclick="showServices()">Services</a></li>
+            <li><a onclick="showHome()">More</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN HOME PAGE -->
+    <div id="homePage" class="home-page">
+        <div class="main-grid">
+            <!-- hero: humans in space + GM Comtech mission -->
+            <div class="hero-section">
+                <div class="pre-title">GM COMTECH · MISSION CONTROL</div>
+                <h1 class="main-title">Humans in <span>Space</span></h1>
+                <p class="description">
+                    For more than two decades, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge. <strong>GM Comtech</strong> brings that same pioneering spirit to your digital world — professional IT solutions, computer repair, and 24/7 support.
+                </p>
+            </div>
+
+            <!-- service cards preview -->
+            <div class="card-panel">
+                <div class="service-card" onclick="showServiceDetail('repair')">
+                    <div class="card-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+                    <h3>Computer repair</h3>
+                    <div class="card-sub">Module maintenance</div>
+                    <p class="card-desc">Motherboard, screen, battery – component-level fix.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('itsupport')">
+                    <div class="card-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>IT support</h3>
+                    <div class="card-sub">Mission control</div>
+                    <p class="card-desc">24/7 business maintenance, cloud & servers.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('upgrade')">
+                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Hardware upgrade</h3>
+                    <div class="card-sub">Propulsion boost</div>
+                    <p class="card-desc">SSD, RAM, GPU – launch your performance.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('network')">
+                    <div class="card-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h3>Networking & CCTV</h3>
+                    <div class="card-sub">Deep space comms</div>
+                    <p class="card-desc">Wi‑Fi, cabling, IP cameras, access control.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('data')">
+                    <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Data recovery</h3>
+                    <div class="card-sub">Black box retrieval</div>
+                    <p class="card-desc">HDD, SSD, pen drive – emergency service.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('virus')">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Virus & malware</h3>
+                    <div class="card-sub">Decontamination</div>
+                    <p class="card-desc">Deep cleanup, ransomware help, security.</p>
+                </div>
+            </div>
+
+            <!-- stats section -->
+            <div class="topic-row">
+                <div class="topic-item">
+                    <div class="label">Living in Space</div>
+                    <div class="value">10+ years</div>
+                    <div class="detail">GM Comtech experience</div>
+                </div>
+                <div class="topic-item">
+                    <div class="label">Commercial Space</div>
+                    <div class="value">5000+</div>
+                    <div class="detail">repairs completed</div>
+                </div>
+                <div class="topic-item">
+                    <div class="label">Astronauts</div>
+                    <div class="value">24/7</div>
+                    <div class="detail">support crew</div>
+                </div>
+                <div class="topic-item">
+                    <div class="label">Spacecraft & Rockets</div>
+                    <div class="value">98%</div>
+                    <div class="detail">success rate</div>
+                </div>
+            </div>
+
+            <!-- quote block -->
+            <div class="quote-block">
+                <p>“For more than two decades, people have lived and worked continuously aboard the International Space Station, advancing scientific knowledge — and <strong>GM Comtech</strong> brings that reliability to your devices.”</p>
+                <div class="author">— GM COMTECH MISSION CONTROL</div>
+            </div>
+
+            <!-- big statement -->
+            <div class="big-statement">
+                <h2>Humans in</h2>
+                <div class="badge">Space</div>
+                <h2>— GM Comtech, your digital frontier</h2>
+            </div>
+
+            <!-- contact section -->
+            <div class="contact-module" id="contactSection">
+                <div style="margin-bottom:2rem;"><i class="fa-solid fa-radio" style="color:#7bb0ff;"></i> <span style="text-transform:uppercase;letter-spacing:2px;">GM COMTECH MISSION CONTROL</span></div>
+                <div class="contact-flex">
+                    <div class="info-panel">
+                        <div class="mission-info"><i class="fa-solid fa-phone"></i> +60 17-921 4418</div>
+                        <div class="mission-info"><i class="fa-solid fa-envelope"></i> gm.comtech@hotmail.com</div>
+                        <div class="mission-info"><i class="fa-solid fa-location-dot"></i> Gua Musang, Kelantan</div>
+                        <div class="mission-info"><i class="fa-regular fa-clock"></i> Sat–Thu 9am–6pm</div>
+                    </div>
+                    <div>
+                        <form id="quickForm" class="contact-form">
+                            <input type="text" id="name" placeholder="Your name" required>
+                            <span class="error-msg" id="nameError"></span>
+                            <input type="email" id="email" placeholder="Email address" required>
+                            <span class="error-msg" id="emailError"></span>
+                            <input type="tel" id="phone" placeholder="Phone (optional)">
+                            <span class="error-msg" id="phoneError"></span>
+                            <textarea id="message" rows="3" placeholder="How can we help?" required></textarea>
+                            <span class="error-msg" id="messageError"></span>
+                            <button type="submit" class="btn-primary">Send transmission <i class="fa-solid fa-arrow-up"></i></button>
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- footer -->
+            <div class="footer-note">
+                <div>© 2025 GM Comtech · Humans in Space concept</div>
+                <div><i class="fa-brands fa-spacex"></i>  ·  <i class="fa-solid fa-satellite"></i>  ·  +60 17-921 4418</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MULTIMEDIA PAGE -->
+    <div id="multimediaPage" style="display: none;">
+        <div class="main-grid">
+            <!-- back button -->
+            <div class="back-link" onclick="showHome()">
+                <i class="fa-solid fa-arrow-left"></i> Back to Mission Control
+            </div>
+
+            <!-- multimedia header -->
+            <div class="hero-section">
+                <div class="pre-title">GM COMTECH · SPACE VISUALS</div>
+                <h1 class="main-title">Multimedia <span>Gallery</span></h1>
+                <p class="description">
+                    Experience the intersection of space exploration and technology through our curated collection of images, videos, and interactive content from GM Comtech's mission archive.
+                </p>
+            </div>
+
+            <!-- featured media -->
+            <div style="margin: 3rem 0;">
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+                    <!-- main featured -->
+                    <div style="background: #0e1f38; border-radius: 32px; overflow: hidden; border: 1px solid #2f5580;">
+                        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format" alt="Earth from space" style="width: 100%; height: 300px; object-fit: cover;">
+                        <div style="padding: 2rem;">
+                            <h3 style="color: white; font-size: 1.8rem;">Earth Observation</h3>
+                            <p style="color: #9bb0d0;">Captured by GM Comtech's imaging satellites, showcasing the beauty of our planet from low orbit.</p>
+                            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                                <span style="color: #7bb0ff;"><i class="fa-regular fa-heart"></i> 2.3k likes</span>
+                                <span style="color: #7bb0ff;"><i class="fa-regular fa-eye"></i> 12.5k views</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- side cards -->
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="background: #0e1f38; border-radius: 24px; padding: 1.5rem; border: 1px solid #2f5580;">
+                            <i class="fa-solid fa-play" style="color: #7bb0ff; font-size: 2rem;"></i>
+                            <h4 style="color: white; margin: 0.5rem 0;">ISS Tour 2025</h4>
+                            <p style="color: #9bb0d0;">4K walkthrough of the International Space Station with GM Comtech technology</p>
+                        </div>
+                        <div style="background: #0e1f38; border-radius: 24px; padding: 1.5rem; border: 1px solid #2f5580;">
+                            <i class="fa-solid fa-image" style="color: #7bb0ff; font-size: 2rem;"></i>
+                            <h4 style="color: white; margin: 0.5rem 0;">Spacewalk Gallery</h4>
+                            <p style="color: #9bb0d0;">100+ photos from extravehicular activities using GM Comtech equipment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- gallery grid -->
+            <h2 style="font-size: 2.2rem; margin: 3rem 0 2rem; color: white;">Image Archive</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- image cards -->
+                <div class="service-card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format" alt="Rocket launch" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3>Falcon Heavy Launch</h3>
+                        <p style="color: #9bb0d0;">GM Comtech communication systems enabled real-time telemetry</p>
+                        <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                            <span><i class="fa-regular fa-star" style="color: #7bb0ff;"></i> 342</span>
+                            <span style="color: #7bb0ff;">View <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?w=600&auto=format" alt="Astronaut" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3>Spacewalk</h3>
+                        <p style="color: #9bb0d0;">Astronaut using GM Comtech equipped communication array</p>
+                        <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                            <span><i class="fa-regular fa-star" style="color: #7bb0ff;"></i> 521</span>
+                            <span style="color: #7bb0ff;">View <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=600&auto=format" alt="Space station" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3>ISS Module</h3>
+                        <p style="color: #9bb0d0;">Powered by GM Comtech's advanced computing systems</p>
+                        <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                            <span><i class="fa-regular fa-star" style="color: #7bb0ff;"></i> 234</span>
+                            <span style="color: #7bb0ff;">View <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=600&auto=format" alt="Milky Way" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3>Deep Space</h3>
+                        <p style="color: #9bb0d0;">Galaxy imaging processed by GM Comtech servers</p>
+                        <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                            <span><i class="fa-regular fa-star" style="color: #7bb0ff;"></i> 876</span>
+                            <span style="color: #7bb0ff;">View <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- video section -->
+            <h2 style="font-size: 2.2rem; margin: 4rem 0 2rem; color: white;">Featured Videos</h2>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
+                <div style="background: #0e1f38; border-radius: 32px; padding: 1.5rem; border: 1px solid #2f5580;">
+                    <div style="background: #1e3a5f; height: 200px; border-radius: 24px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-play" style="font-size: 4rem; color: #7bb0ff;"></i>
+                    </div>
+                    <h3>GM Comtech: Powering Space Communications</h3>
+                    <p style="color: #9bb0d0;">How our technology enables deep space missions</p>
+                </div>
+                <div style="background: #0e1f38; border-radius: 32px; padding: 1.5rem; border: 1px solid #2f5580;">
+                    <div style="background: #1e3a5f; height: 200px; border-radius: 24px; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-play" style="font-size: 4rem; color: #7bb0ff;"></i>
+                    </div>
+                    <h3>Tour of the ISS: GM Comtech Edition</h3>
+                    <p style="color: #9bb0d0;">See our hardware in action aboard the space station</p>
+                </div>
+            </div>
+
+            <!-- interactive stats -->
+            <div class="quote-block" style="margin: 4rem 0;">
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; text-align: center;">
+                    <div>
+                        <div style="font-size: 3rem; color: #7bb0ff;">1.2M+</div>
+                        <div style="color: #9bb0d0;">Media Views</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 3rem; color: #7bb0ff;">5.6K</div>
+                        <div style="color: #9bb0d0;">Images Archived</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 3rem; color: #7bb0ff;">342</div>
+                        <div style="color: #9bb0d0;">Video Features</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES OVERVIEW PAGE -->
+    <div id="servicesPage" style="display: none;">
+        <div class="main-grid">
+            <!-- back button -->
+            <div class="back-link" onclick="showHome()">
+                <i class="fa-solid fa-arrow-left"></i> Back to Mission Control
+            </div>
+
+            <!-- services header -->
+            <div class="hero-section">
+                <div class="pre-title">GM COMTECH · SERVICE MODULES</div>
+                <h1 class="main-title">Mission <span>Services</span></h1>
+                <p class="description">
+                    Explore our full range of technical capabilities. Each service module is designed with the precision and reliability of space-grade engineering, delivered to your location.
+                </p>
+            </div>
+
+            <!-- all service cards -->
+            <div class="card-panel" style="margin-top: 2rem;">
+                <div class="service-card" onclick="showServiceDetail('repair')">
+                    <div class="card-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+                    <h3>Computer repair</h3>
+                    <div class="card-sub">Module maintenance</div>
+                    <p class="card-desc">Motherboard, screen, battery, component-level diagnostics.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('itsupport')">
+                    <div class="card-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>IT support</h3>
+                    <div class="card-sub">Mission control</div>
+                    <p class="card-desc">24/7 business maintenance, cloud infrastructure, servers.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('upgrade')">
+                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Hardware upgrade</h3>
+                    <div class="card-sub">Propulsion boost</div>
+                    <p class="card-desc">SSD, RAM, GPU – launch your performance.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('network')">
+                    <div class="card-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <h3>Networking & CCTV</h3>
+                    <div class="card-sub">Deep space comms</div>
+                    <p class="card-desc">Wi‑Fi, cabling, IP cameras, access control.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('data')">
+                    <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Data recovery</h3>
+                    <div class="card-sub">Black box retrieval</div>
+                    <p class="card-desc">HDD, SSD, pen drive – emergency service.</p>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('virus')">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Virus & malware</h3>
+                    <div class="card-sub">Decontamination</div>
+                    <p class="card-desc">Deep cleanup, ransomware help, security protocols.</p>
+                </div>
+            </div>
+
+            <!-- service features table -->
+            <div class="quote-block" style="margin: 3rem 0;">
+                <h3 style="color: white; margin-bottom: 2rem; font-size: 2rem;">Service Comparison</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center;">
+                    <div style="background: #0e1f38; padding: 1.5rem; border-radius: 24px;">
+                        <i class="fa-solid fa-bolt" style="color: #7bb0ff; font-size: 2rem;"></i>
+                        <h4 style="margin: 0.5rem 0;">Emergency</h4>
+                        <p>24/7 response</p>
+                    </div>
+                    <div style="background: #0e1f38; padding: 1.5rem; border-radius: 24px;">
+                        <i class="fa-solid fa-wrench" style="color: #7bb0ff; font-size: 2rem;"></i>
+                        <h4 style="margin: 0.5rem 0;">Warranty</h4>
+                        <p>3-12 months</p>
+                    </div>
+                    <div style="background: #0e1f38; padding: 1.5rem; border-radius: 24px;">
+                        <i class="fa-solid fa-truck" style="color: #7bb0ff; font-size: 2rem;"></i>
+                        <h4 style="margin: 0.5rem 0;">On-site</h4>
+                        <p>Free pickup</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- call to action -->
+            <div style="background: #0e1f38; border-radius: 60px; padding: 3rem; text-align: center; margin: 2rem 0; border: 1px solid #2f5580;">
+                <h2 style="color: white; font-size: 2rem;">Ready to launch your service request?</h2>
+                <p style="color: #9bb0d0; margin: 1rem 0;">Contact mission control for immediate assistance</p>
+                <button class="btn-primary" onclick="showHome(); smoothScroll('contactSection')" style="width: auto; padding: 1rem 3rem;">
+                    Contact Now <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- container for individual service details -->
+    <div id="serviceDetailContainer" style="display: none;"></div>
+
+    <button class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+    <!-- EmailJS library -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</body>
+</html>

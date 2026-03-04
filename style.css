@@ -1,0 +1,484 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #030614;
+    color: #ffffff;
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+/* deep space background */
+.universe-bg {
+    background: radial-gradient(circle at 30% 20%, #0b1c3a, #030614 80%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* navigation - NASA style with GM Comtech */
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(75, 120, 200, 0.2);
+    backdrop-filter: blur(8px);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+}
+
+.gm-logo {
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #ffffff, #7bb0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.slash {
+    color: #2f6bb0;
+    font-weight: 300;
+    font-size: 1.8rem;
+}
+
+.explore-tag {
+    color: #9ab6f0;
+    font-weight: 400;
+    font-size: 1rem;
+    border-left: 1px solid #2f4b7c;
+    padding-left: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #d0e2ff;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 4px;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: white;
+    border-bottom-color: #4b8bff;
+}
+
+.nav-links .highlight {
+    background: rgba(21, 112, 239, 0.2);
+    padding: 0.5rem 1.2rem;
+    border-radius: 30px;
+    border: 1px solid #3b6bc0;
+}
+
+/* main container */
+.main-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 3rem;
+    flex: 1;
+    width: 100%;
+}
+
+/* hero section - humans in space concept with GM Comtech */
+.hero-section {
+    margin: 2rem 0 3rem;
+}
+
+.pre-title {
+    color: #7f9fcf;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.main-title {
+    font-size: clamp(2.8rem, 10vw, 6rem);
+    font-weight: 700;
+    line-height: 1.0;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #ffffff, #b8d0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.2rem;
+    letter-spacing: -1px;
+}
+
+.main-title span {
+    background: linear-gradient(135deg, #ffffff, #8bb4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.description {
+    max-width: 700px;
+    color: #b4cbf5;
+    font-size: 1.2rem;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    border-left: 2px solid #3466aa;
+    padding-left: 1.8rem;
+}
+
+.description strong {
+    color: white;
+    font-weight: 500;
+}
+
+/* service cards - space station modules */
+.card-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.service-card {
+    background: rgba(7, 19, 38, 0.7);
+    backdrop-filter: blur(4px);
+    border: 1px solid #26456e;
+    border-radius: 32px;
+    padding: 2rem 1.5rem;
+    transition: 0.2s ease;
+    box-shadow: 0 20px 30px -20px #00000080;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    border-color: #5588dd;
+    background: rgba(12, 28, 50, 0.8);
+    transform: translateY(-6px);
+}
+
+.card-icon {
+    font-size: 2.6rem;
+    margin-bottom: 1.2rem;
+    color: #9bbfff;
+}
+
+.service-card h3 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+    color: white;
+}
+
+.card-sub {
+    color: #b6ceff;
+    font-size: 0.9rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card-desc {
+    color: #9bb0d0;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+}
+
+/* stats / living in space section */
+.topic-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 4rem 0;
+}
+
+.topic-item {
+    flex: 1 1 180px;
+    border-top: 1px solid #315f99;
+    padding-top: 1.2rem;
+}
+
+.topic-item .label {
+    color: #a0bcff;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.topic-item .value {
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: white;
+    margin-top: 0.2rem;
+}
+
+.topic-item .detail {
+    color: #7b98cc;
+    font-size: 0.9rem;
+}
+
+/* quote block - ISS legacy with GM Comtech */
+.quote-block {
+    background: linear-gradient(145deg, #0a1a30, #030b18);
+    border-radius: 50px;
+    padding: 2.8rem 3rem;
+    border: 1px solid #2e4970;
+    margin: 3rem 0;
+}
+
+.quote-block p {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #ebf3ff;
+    max-width: 900px;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.quote-block strong {
+    color: white;
+    font-weight: 500;
+}
+
+.quote-block .author {
+    color: #7fa2df;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* humans in space big statement */
+.big-statement {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 3rem 0 2rem;
+}
+
+.big-statement h2 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: white;
+}
+
+.badge {
+    background: transparent;
+    border: 1px solid #4f7ece;
+    border-radius: 40px;
+    padding: 0.3rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 300;
+    color: #c5dcff;
+}
+
+/* contact form - mission control */
+.contact-module {
+    background: rgba(7, 19, 38, 0.8);
+    border: 1px solid #315f99;
+    border-radius: 48px;
+    padding: 3rem;
+    margin: 4rem 0;
+    backdrop-filter: blur(4px);
+}
+
+.contact-flex {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.info-panel .mission-info {
+    background: #0e1f38;
+    border-radius: 28px;
+    padding: 1.8rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #2f5580;
+}
+
+.info-panel i {
+    color: #7bb0ff;
+    width: 32px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    background: #0e1f38;
+    border: 1px solid #2f5580;
+    border-radius: 40px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.2rem;
+    color: white;
+    font-family: inherit;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: #4b8bff;
+    box-shadow: 0 0 0 3px #1e3a6b;
+}
+
+.error-msg {
+    color: #f77;
+    font-size: 0.8rem;
+    margin-top: -1rem;
+    margin-bottom: 0.8rem;
+    display: none;
+}
+
+.btn-primary {
+    background: #1e4a8b;
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.2s;
+    border: 1px solid #5588dd;
+}
+
+.btn-primary:hover {
+    background: #2a5cab;
+    transform: scale(1.02);
+}
+
+.form-status {
+    margin-top: 1rem;
+    color: #7bb0ff;
+    display: none;
+    text-align: center;
+}
+
+/* footer */
+.footer-note {
+    border-top: 1px solid #1d3557;
+    margin-top: 4rem;
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    color: #5680b5;
+    font-size: 0.9rem;
+}
+
+/* back to top */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #1e4a8b;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid #7bb0ff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.2s;
+    z-index: 100;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* detail pages (service) */
+#serviceDetailContainer {
+    padding: 2rem 3rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0e1f38;
+    padding: 12px 28px;
+    border-radius: 40px;
+    margin-bottom: 30px;
+    border: 1px solid #315f99;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    border-color: #7bb0ff;
+    transform: translateX(-4px);
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    background: #0e1f38;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    margin-bottom: 12px;
+    border: 1px solid #2f5580;
+}
+
+.price-amount {
+    color: #7bb0ff;
+    font-weight: 600;
+}
+
+/* hide/show */
+.home-page {
+    display: block;
+}
+
+/* responsive */
+@media (max-width: 700px) {
+    .nav-bar {
+        flex-direction: column;
+        align-items: start;
+        padding: 1.5rem;
+    }
+    
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        margin-top: 1rem;
+    }
+    
+    .contact-flex {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-grid {
+        padding: 1.5rem;
+    }
+    
+    .quote-block p {
+        font-size: 1.2rem;
+    }
+    
+    .big-statement h2 {
+        font-size: 2rem;
+    }
+}
